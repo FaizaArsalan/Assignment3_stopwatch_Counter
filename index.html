@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Scoreboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Time and Score Dashboard</h1>
+
+    <!-- TIMER -->
+    <div class="timer">
+      <div id="time">00:00</div>
+      <div class="timer-buttons">
+        <button id="start">Start</button>
+        <button id="pause">Pause</button>
+        <button id="reset">Reset</button>
+      </div>
+    </div>
+
+    <!-- TEAMS -->
+    <div class="teams">
+      <div class="team">
+        <h2>Team A</h2>
+        <div id="scoreA" class="score">0</div>
+      </div>
+
+      <div class="team">
+        <h2>Team B</h2>
+        <div id="scoreB" class="score">0</div>
+      </div>
+    </div>
+
+    <!-- DICE GAME -->
+    <div class="dice-game">
+      <h3>Dice Round</h3>
+      <div class="dice">
+        <span id="diceA">🎲</span>
+        <span id="diceB">🎲</span>
+      </div>
+      <button id="rollDice">Roll Dice</button>
+    </div>
+
+    <!-- ACTIONS -->
+    <div class="actions">
+      <button id="endMatch">End Match</button>
+      <button id="newMatch">New Match</button>
+    </div>
+
+    <p id="result"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
